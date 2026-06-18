@@ -1,10 +1,10 @@
 # Techtalks-CollabIQ
 To build an intelligent platform that transforms how students form teams and execute projects by combining smart matching, structured planning, and AI-assisted guidance.
-SkillForge AI
+CollabIQ AI
 
 ## AI-Powered Project Team Builder & Collaboration Platform
 
-SkillForge AI is a web-based platform that helps students transform individual skills into **balanced project teams**, generate project ideas, and manage project execution in a structured and intelligent way.
+CollabIQ AI is a web-based platform that helps students transform individual skills into **balanced project teams**, generate project ideas, and manage project execution in a structured and intelligent way.
 
 It focuses on improving how students collaborate by combining **smart team formation, role assignment, project planning, and AI-assisted guidance**.
 
@@ -12,7 +12,7 @@ It focuses on improving how students collaborate by combining **smart team forma
 
 # Project Idea
 
-SkillForge AI solves a common problem in academic environments:
+CollabIQ solves a common problem in academic environments:
 
 Students struggle to:
 - Find the right teammates
